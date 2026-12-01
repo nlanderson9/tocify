@@ -1,41 +1,24 @@
-# Weekly ToC Digest (week of 2026-11-24)
+# Weekly ToC Digest (week of 2026-12-01)
 
-The relevance of the selected items has been assessed based on the scoring calibration for the user's interests in cognitive neuroscience and neuroimaging. Items focused on mental imagery, memory, functional connectivity, and innovative methodologies in neuroimaging were prioritized. Broader behavioral and clinical papers not directly related to these themes were down-weighted. Items were triaged based on a focus on cognitive neuroscience topics such as mental imagery, functional connectivity, and memory-related cognition. The scoring reflects relevance based on the user's specified interests, prioritizing articles that explore the interactions between brain networks and cognitive processes. The selected items largely focus on cognitive neuroscience, particularly emphasizing brain networks and memory-related themes, which align with the user’s research interests. Several articles in cognitive psychology and neuroscience directly connect individual differences and emotional regulation.
+No items directly matched user interests in mental imagery, functional connectivity, or episodic memory. The highest-ranked items were related to cognitive neuroscience, particularly concerning how memory processes and connections between sensory modalities function in the human brain. The following list contains relevant papers based on the user’s interests in mental imagery, functional connectivity, episodic memory, cognitive neuroscience methods, and network organization. The current week features various articles; however, very few align with the specific interests of the scientist in neuroimaging, mental imagery, or related cognitive neuroscience topics. This digest focuses on items most relevant to cognitive neuroscience, functional connectivity, memory-related cognition, and neuroimaging methodologies. It's filtered to highlight papers that align closely with the user's research interests.
 
-**Included:** 24 (score ≥ 0.35)  
-**Scored:** 31 total items
+**Included:** 21 (score ≥ 0.35)  
+**Scored:** 25 total items
 
 ---
 
-## [Mental Imagery and Cognitive Function: A Theory-Driven Systematic Review of Behavioral Outcomes and Neuroplastic Mechanisms Across Clinical and Healthy Populations](https://link.springer.com/article/10.1007/s11065-026-09722-9)
-*Neuropsychology Review*  
-Score: **1.00**  
-Published: 2026-11-20T00:00:00
-Tags: imagery, cognitive function, neuroplasticity, methods
+## [Hippocampal reactivation of aversive experience promotes a slow-breathing recovery state](https://www.nature.com/articles/s41593-026-02519-2)
+*Nature Neuroscience*  
+Score: **0.95**  
+Published: 2026-11-27T00:00:00+00:00
+Tags: hippocampus, memory, cognition, neuroscience, recovery
 
-This paper directly addresses mental imagery and its cognitive implications, making it highly relevant to my interests in cognitive function and neuroplasticity.
+This study explores the hippocampal role in stress recovery, linking it to cognitive processes and physiological states, which is highly relevant to memory and brain organization.
 
 <details>
 <summary>RSS summary</summary>
 
-<p>Cognitive decline is a growing concern across the lifespan, impacting quality of life and functional independence. While imagery-based interventions have shown promise for enhancing cognitive function, the strength of evidence, neurobiological mechanisms, and optimal protocols remain unclear. This systematic review synthesized behavioral and neurobiological evidence on imagery-based interventions for cognitive enhancement across healthy and clinical populations, using a theory-driven framewor…
-
-</details>
-
----
-
-## [Free recall reveals novel effects of semantic relatedness on recall structure and memory performance](https://link.springer.com/article/10.3758/s13414-026-03350-4)
-*Attention, Perception & Psychophysics*  
-Score: **0.92**  
-Published: 2026-11-22T00:00:00+00:00
-Tags: memory, cognition, recall
-
-This study directly explores memory recall, emphasizing semantic relationships which closely relates to your focus on memory and cognition.
-
-<details>
-<summary>RSS summary</summary>
-
-Abstract <p>Research into human memory has consistently shown that recall is not random but organized by systematic regularities, such as temporal and semantic contiguity. While semantic relationships between items are known to influence memory performance, their impact on the organization of retrieval in unconstrained (free) recall remains less understood. The present study investigated how semantic structure influences both on retrieval organization and memory performance. Across two experimen…
+<p>Nature Neuroscience, Published online: 27 November 2026; <a href="https://www.nature.com/articles/s41593-026-02519-2">doi:10.1038/s41593-026-02519-2</a></p>Mahéo, Bagur et al. show that after escaping danger, mice enter a distinct slow-breathing state that promotes recovery from stress, revealing that recovery is an active physiological process rather than a passive return to baseline.
 
 </details>
 
@@ -45,9 +28,9 @@ Abstract <p>Research into human memory has consistently shown that recall is not
 *Journal of Cognitive Neuroscience*  
 Score: **0.90**  
 Published: 2026-12-01T00:00:00+00:00
-Tags: memory, navigation, neuroimaging, cognitive neuroscience
+Tags: memory, navigation, episodic, neuroimaging
 
-This paper investigates the interconnections between episodic memory and navigation, which relates directly to internal representations and neuroimaging methodologies.
+This paper explores the neural ties between episodic memory and navigation, showcasing an investigation of memory processes that can enhance understanding of cognitive neuroscience.
 
 <details>
 <summary>RSS summary</summary>
@@ -58,13 +41,81 @@ This paper investigates the interconnections between episodic memory and navigat
 
 ---
 
+## [Functional connectome fingerprinting across six years of adolescence reveals a reproducible network hierarchy](https://www.biorxiv.org/content/10.64898/2026.11.28.769900v1?rss=1)
+*bioRxiv neuroscience*  
+Score: **0.90**  
+Published: 2026-11-30T00:00:00+00:00
+Tags: connectivity, functional connectivity, development
+
+This study investigates individual differences in brain organization over adolescence, emphasizing functional connectivity, which aligns with the user's focus on individual-level brain organization and connectivity.
+
+<details>
+<summary>RSS summary</summary>
+
+Functional connectomes contain individually distinctive patterns of brain organization, but less is known about how these signatures persist across multiple stages of development. We examined longitudinal functional connectome fingerprinting across four developmental time points across six years using resting-state fMRI data from the Adolescent Brain Cognitive Development (ABCD) Study. Primary analyses included 157 participants with Gordon-parcellated functional connectivity matrices available a…
+
+</details>
+
+---
+
+## [Antidepressant mechanism and treatment response define distinct hippocampal-amygdala circuit biomarkers during emotional memory in humans](https://www.nature.com/articles/s41398-026-04580-8)
+*Translational Psychiatry*  
+Score: **0.90**  
+Published: 2026-11-27T00:00:00+00:00
+Tags: memory, hippocampus, circuit, biomarkers, neuroimaging
+
+This paper examines the biomarkers in emotional memory related to hippocampal circuitry, connecting deeply with neuroimaging and memory cognition.
+
+<details>
+<summary>RSS summary</summary>
+
+<p>Translational Psychiatry, Published online: 27 November 2026; <a href="https://www.nature.com/articles/s41398-026-04580-8">doi:10.1038/s41398-026-04580-8</a></p>Antidepressant mechanism and treatment response define distinct hippocampal-amygdala circuit biomarkers during emotional memory in humans
+
+</details>
+
+---
+
+## [Engram neurons retain a causal role in memory retrieval for up to one year](https://www.biorxiv.org/content/10.64898/2026.11.27.769755v1?rss=1)
+*bioRxiv neuroscience*  
+Score: **0.85**  
+Published: 2026-11-30T00:00:00+00:00
+Tags: memory, hippocampus, retrieval
+
+This paper explores memory retrieval and the role of specific neurons over extended periods, linking directly to episodic memory and internal representations, both of which are central to the user's research interests.
+
+<details>
+<summary>RSS summary</summary>
+
+Neural representations change over time, raising questions about how memories persist. Using activity-dependent tagging, we labeled neurons recruited during fear learning and examined their contribution to memory across extended retention intervals. Optogenetic inhibition and activation revealed that amygdala and hippocampal engram neurons retain a causal role in memory expression for up to one year, even as the neural circuits supporting memory evolve over time.
+
+</details>
+
+---
+
+## [Neuroligin-1 deficiency in hippocampal CA3 drives sevoflurane-induced cognitive impairment via synaptic and network dysfunction](https://www.nature.com/articles/s41398-026-04569-3)
+*Translational Psychiatry*  
+Score: **0.85**  
+Published: 2026-11-27T00:00:00+00:00
+Tags: hippocampus, cognition, network, dysfunction
+
+The study of synaptic dysfunction in relation to cognitive impairment is directly relevant to individual brain differences and network organization.
+
+<details>
+<summary>RSS summary</summary>
+
+<p>Translational Psychiatry, Published online: 27 November 2026; <a href="https://www.nature.com/articles/s41398-026-04569-3">doi:10.1038/s41398-026-04569-3</a></p>Neuroligin-1 deficiency in hippocampal CA3 drives sevoflurane-induced cognitive impairment via synaptic and network dysfunction
+
+</details>
+
+---
+
 ## [Long-term Memory Contributions to Working Memory: A Contralateral Delay Activity Study](https://direct.mit.edu/jocn/article/38/12/2335/139018/Long-term-Memory-Contributions-to-Working-Memory-A)
 *Journal of Cognitive Neuroscience*  
-Score: **0.85**  
+Score: **0.80**  
 Published: 2026-12-01T00:00:00+00:00
-Tags: memory, working memory, cognitive neuroscience, EEG
+Tags: memory, working memory, cognitive neuroscience
 
-This study explores how long-term memory influences working memory, directly addressing mechanisms of memory-guided cognition and connectivity.
+The study looks at the interaction between long-term and working memory, which ties into memory-guided cognition, enhancing the understanding of the functional architecture in the brain.
 
 <details>
 <summary>RSS summary</summary>
@@ -75,120 +126,35 @@ This study explores how long-term memory influences working memory, directly add
 
 ---
 
-## [Reappraising emotion regulation](https://www.nature.com/articles/s41583-026-01112-7)
-*Nature Reviews Neuroscience*  
-Score: **0.85**  
-Published: 2026-11-23T00:00:00+00:00
-Tags: emotion, regulation, neuroscience
-
-The article investigates cognitive reappraisal in emotional regulation and its neural correlates, relevant to both cognitive neuroscience and emotional memory.
-
-<details>
-<summary>RSS summary</summary>
-
-<p>Nature Reviews Neuroscience, Published online: 23 November 2026; <a href="https://www.nature.com/articles/s41583-026-01112-7">doi:10.1038/s41583-026-01112-7</a></p>The assumed link between cognitive reappraisal and activity in regulatory prefrontal circuits in humans is shown to be absent in task-based functional MRI datasets.
-
-</details>
-
----
-
-## [Effective connectivity reveals hippocampal disruptions during conditioning and extinction are associated with adolescent anxiety](https://www.nature.com/articles/s41398-026-04574-6)
-*Translational Psychiatry*  
-Score: **0.80**  
-Published: 2026-11-21T00:00:00
-Tags: connectivity, hippocampus, anxiety, memory
-
-The study examines connectivity in the hippocampus related to anxiety, linking functional connectivity to memory processes in a developmental context.
-
-<details>
-<summary>RSS summary</summary>
-
-<p>Translational Psychiatry, Published online: 21 November 2026; <a href="https://www.nature.com/articles/s41398-026-04574-6">doi:10.1038/s41398-026-04574-6</a></p>Effective connectivity reveals hippocampal disruptions during conditioning and extinction are associated with adolescent anxiety
-
-</details>
-
----
-
-## [Neighbourhood influence on health in epilepsy](https://www.nature.com/articles/s41582-026-01296-7)
-*Nature Reviews Neurology*  
-Score: **0.78**  
-Published: 2026-11-23T00:00:00+00:00
-Tags: epilepsy, social factors, neuroimaging
-
-This study connects socio-economic factors with neurological health, potentially relevant to understanding individual differences in cognitive function.
-
-<details>
-<summary>RSS summary</summary>
-
-<p>Nature Reviews Neurology, Published online: 23 November 2026; <a href="https://www.nature.com/articles/s41582-026-01296-7">doi:10.1038/s41582-026-01296-7</a></p>A retrospective study of epilepsy-surgery candidates shows that the socioeconomic status of the neighbourhood in which the candidate lived is linked to network-level brain alterations. The finding adds to the growing body of evidence that supports an important role for social factors in shaping health outcomes in epilepsy.
-
-</details>
-
----
-
-## [Evoked Electroencephalographic Responses to Naturalistic Speech: A Review of Analytic Methods, Current Insights, and Future Directions](https://direct.mit.edu/jocn/article/38/12/2395/139017/Evoked-Electroencephalographic-Responses-to)
-*Journal of Cognitive Neuroscience*  
-Score: **0.75**  
-Published: 2026-12-01T00:00:00+00:00
-Tags: methods, EEG, cognitive neuroscience
-
-This review addresses EEG methodologies for understanding processing, which ties into neuroimaging innovations and the study of cognition.
-
-<details>
-<summary>RSS summary</summary>
-
-<span class="paragraphSection"><div class="boxTitle">Abstract</div>The use of natural and naturalistic speech, including continuous narratives, is increasingly popular among researchers who use EEG to study speech and language processing. Despite bridging the gap between laboratory studies and real-life situations, its continuous, multidimensional, and overlapping nature poses several difficulties to the classic ERP analysis. This review provides a conceptual overview of more recent analytic met…
-
-</details>
-
----
-
-## [N1 Suppression to Audiovisual Self-generated Sensory Events](https://direct.mit.edu/jocn/article/38/12/2270/139019/N1-Suppression-to-Audiovisual-Self-generated)
-*Journal of Cognitive Neuroscience*  
-Score: **0.70**  
-Published: 2026-12-01T00:00:00+00:00
-Tags: cognitive neuroscience, EEG
-
-This paper investigates neural responses to self-generated events, which contribute to understanding cognitive processes and prediction in neural functioning.
-
-<details>
-<summary>RSS summary</summary>
-
-<span class="paragraphSection"><div class="boxTitle">Abstract</div>The ability to discriminate between self-generated and externally generated events is crucial for adaptive behavior. Attenuated N1 responses to self-initiated sensory events indicate a successful discrimination process based on internal prediction models. The sensory attenuation in the N1 (and P2) component has been shown across different sensory modalities (audition, vision, touch), emphasizing the modality independence of the u…
-
-</details>
-
----
-
-## [Shared Neural Dynamics of Sentence-Level Language Processing in Verbally Proficient Autistic and Non-Autistic Adults](https://www.biorxiv.org/content/10.64898/2026.11.20.768199v1?rss=1)
+## [A multiscale state space for regional BOLD activity on the structural connectome: application to concurrent TMS-fMRI](https://www.biorxiv.org/content/10.64898/2026.11.27.768421v1?rss=1)
 *bioRxiv neuroscience*  
-Score: **0.70**  
-Published: 2026-11-23T00:00:00+00:00
-Tags: neural dynamics, cognitive neuroscience, EEG, memory
+Score: **0.80**  
+Published: 2026-11-30T00:00:00+00:00
+Tags: precision imaging, functional connectivity, methods
 
-This study utilizes EEG to investigate neural dynamics during sentence processing, which connects directly to cognitive neuroscience through language processing and potentially memory.
+The study introduces a new framework for analyzing BOLD activity related to the structural connectome, which relates to precision imaging and functional networks, matching the user's methodological interest.
 
 <details>
 <summary>RSS summary</summary>
 
-Autistic individuals often show atypical language development during childhood, yet many attain typical language proficiency by adulthood. This raises the question of whether the neural processes supporting language differ in autism once language has been acquired. Using electroencephalography (EEG), we compared verbally proficient autistic and non-autistic adults during rapid serial visual presentation of structured sentences and pseudoword lists. Sentence processing elicited oscillatory respon…
+Regional BOLD activity reflects spatial patterns supported by the structural connectome, but regional measures rarely describe how these structural scales combine within a region. We introduce an interpretable framework for regional multiscale BOLD organization. Graph filters decompose each parcel's signal into broad, middle and fine structural scales, and at every eligible frame three coordinates describe how the scales combine: how closely their phases are aligned, how unevenly their amplitude…
 
 </details>
 
 ---
 
-## [Multimodal alterations of brain structure and function after electroconvulsive therapy in psychiatric disorders: a voxel-based meta-analysis](https://www.nature.com/articles/s41398-026-04582-6)
-*Translational Psychiatry*  
-Score: **0.70**  
-Published: 2026-11-21T00:00:00
-Tags: neuroimaging, meta-analysis, psychiatric disorders, functional connectivity
+## [Brain area’s mysterious role in speech decoded at last](https://www.nature.com/articles/d41586-026-03800-x)
+*Nature*  
+Score: **0.80**  
+Published: 2026-11-27T00:00:00+00:00
+Tags: speech, connectivity, cognition, neuroscience
 
-This meta-analysis presents multimodal imaging data which can provide insights into brain function and organization relevant for neuroimaging methods.
+The decoding of brain areas related to speech informs cognitive neuroscience regarding the integration of function and connectivity.
 
 <details>
 <summary>RSS summary</summary>
 
-<p>Translational Psychiatry, Published online: 21 November 2026; <a href="https://www.nature.com/articles/s41398-026-04582-6">doi:10.1038/s41398-026-04582-6</a></p>Multimodal alterations of brain structure and function after electroconvulsive therapy in psychiatric disorders: a voxel-based meta-analysis
+<p>Nature, Published online: 27 November 2026; <a href="https://www.nature.com/articles/d41586-026-03800-x">doi:10.1038/d41586-026-03800-x</a></p>Wernicke’s area is known for processing spoken words, but brain recordings reveal that it also makes a crucial contribution to a related cognitive task.
 
 </details>
 
@@ -196,11 +162,11 @@ This meta-analysis presents multimodal imaging data which can provide insights i
 
 ## [Enhanced Episodic Memory Encoding Following Modulation of the Amygdala via Transcranial Low-intensity Focused Ultrasound](https://direct.mit.edu/jocn/article/38/12/2349/138338/Enhanced-Episodic-Memory-Encoding-Following)
 *Journal of Cognitive Neuroscience*  
-Score: **0.65**  
+Score: **0.75**  
 Published: 2026-12-01T00:00:00+00:00
-Tags: memory, amygdala, transcranial stimulation
+Tags: memory, amygdala, neuroimaging
 
-This study examines the role of the amygdala in episodic memory modulation, intersecting emotional and cognitive neuroscience.
+This paper investigates how modulating the amygdala influences episodic memory encoding, directly connecting cognitive neuroscience methods with memory systems.
 
 <details>
 <summary>RSS summary</summary>
@@ -211,13 +177,30 @@ This study examines the role of the amygdala in episodic memory modulation, inte
 
 ---
 
+## [Novelty Reveals Functionally Distinct Hippocampal Inhibitory Populations](https://www.biorxiv.org/content/10.64898/2026.11.27.769766v1?rss=1)
+*bioRxiv neuroscience*  
+Score: **0.75**  
+Published: 2026-11-30T00:00:00+00:00
+Tags: memory, hippocampus
+
+This study's focus on hippocampal populations in relation to new information aligns with interests in memory systems and internal representations, important for cognitive neuroscience.
+
+<details>
+<summary>RSS summary</summary>
+
+Systems that integrate new information with existing knowledge must balance plasticity and stability. One solution may be segregated circuits specialized for either stability or plasticity. To probe circuit structure during learning, we imaged neuronal activity as mice moved from a familiar virtual environment to a new one, focusing on parvalbumin-expressing (PV+) interneurons, which provide powerful somatic inhibition. Average PV+ activity decreased on first exposure to the new environment, but…
+
+</details>
+
+---
+
 ## [Neural Reinstatement of Features in Audiovisual Working Memory Indicates Object-based Retrieval](https://direct.mit.edu/jocn/article/38/12/2319/139021/Neural-Reinstatement-of-Features-in-Audiovisual)
 *Journal of Cognitive Neuroscience*  
-Score: **0.60**  
+Score: **0.70**  
 Published: 2026-12-01T00:00:00+00:00
-Tags: working memory, cognitive neuroscience, attention
+Tags: working memory, audiovisual, neuroimaging
 
-This paper investigates how attention influences audiovisual working memory, relating to individual-level organization in cognitive tasks.
+This paper focuses on multi-sensory aspects of working memory, which connects to cognitive mechanisms and neural retrieval processes in memory.
 
 <details>
 <summary>RSS summary</summary>
@@ -228,181 +211,154 @@ This paper investigates how attention influences audiovisual working memory, rel
 
 ---
 
-## [Cross-domain competition for memory reactivation resources during sleep](https://www.biorxiv.org/content/10.64898/2026.11.20.768209v1?rss=1)
-*bioRxiv neuroscience*  
-Score: **0.60**  
-Published: 2026-11-23T00:00:00+00:00
-Tags: memory, reactivation, cognition, neuroimaging
+## [Audio long read: The world’s most precious brain samples — and what they teach us about being human](https://www.nature.com/articles/d41586-026-03900-8)
+*Nature*  
+Score: **0.70**  
+Published: 2026-11-27T00:00:00+00:00
+Tags: neuroimaging, samples, cognition
 
-Explores the interaction of memory reactivation across domains during sleep, which is critical for understanding memory consolidation processes and networks.
+This article focuses on the study of rare brain samples, potentially offering insights into various cognitive processes and neuroimaging applications.
 
 <details>
 <summary>RSS summary</summary>
 
-Targeted Memory Reactivation (TMR) enhances the consolidation of both declarative and procedural memories. As previous research highlights the importance of cross-domain interactions in shaping memory consolidation, we investigated here whether interacting memories from different domains can be co-reactivated by TMR during post-learning sleep, and in turn enhance consolidation. In a fully within-subject design, twenty-four young, healthy participants learned both a motor and an object sequence l…
+<p>Nature, Published online: 27 November 2026; <a href="https://www.nature.com/articles/d41586-026-03900-8">doi:10.1038/d41586-026-03900-8</a></p>Rare neurons taken from living humans are helping researchers test how brain cells behave in their natural environment.
 
 </details>
 
 ---
 
-## [Spectral envelopes of facial movements predict intention, cortical representations, and neural prosthetic control](https://www.cell.com/neuron/fulltext/S0896-6273(26)00812-3?rss=yes)
-*Neuron in press*  
-Score: **0.60**  
-Published: 2026-11-20T00:00:00
-Tags: cortex, cognitive neuroscience, movement
-
-Explores neural representations and their implications for intention prediction which intersects with cognitive processes.
-
-<details>
-<summary>RSS summary</summary>
-
-Hakim et al. introduce face-rhythm, an unsupervised method that tracks and decomposes rodent facial video into components that describe the instantaneous magnitude of movement patterns. Components are consistent across animals, predict expected outcomes during conditioning and operant control, and explain more cortical variance at a lower rank than other methods.
-
-</details>
-
----
-
-## [Animate–Inanimate Object Categorization from Minimal Visual Information in the Human Brain, Human Behavior, and Deep Neural Networks](https://direct.mit.edu/jocn/article/38/12/2287/139020/Animate-Inanimate-Object-Categorization-from)
+## [N1 Suppression to Audiovisual Self-generated Sensory Events](https://direct.mit.edu/jocn/article/38/12/2270/139019/N1-Suppression-to-Audiovisual-Self-generated)
 *Journal of Cognitive Neuroscience*  
-Score: **0.50**  
+Score: **0.65**  
 Published: 2026-12-01T00:00:00+00:00
-Tags: visual cognition, category, cognitive neuroscience
+Tags: cognition, sensory, neuroimaging
 
-This study's focus on object categorization touches on visual processing and cognition, but lacks a strong connection to memory or functional connectivity.
+This research addresses sensory discrimination between self-generated and external stimuli, relevant to understanding representation in cognitive neuroscience.
 
 <details>
 <summary>RSS summary</summary>
 
-<span class="paragraphSection"><div class="boxTitle">Abstract</div>The distinction between animate and inanimate things is a main organizing principle of information in perception and cognition. Yet, animacy, as a visual property, has so far eluded operationalization. Which visual features are necessary and sufficient to discriminate between animate and inanimate objects? At which level of the visual hierarchy does the animate–inanimate distinction emerge? Here, we show that the categorical boun…
+<span class="paragraphSection"><div class="boxTitle">Abstract</div>The ability to discriminate between self-generated and externally generated events is crucial for adaptive behavior. Attenuated N1 responses to self-initiated sensory events indicate a successful discrimination process based on internal prediction models. The sensory attenuation in the N1 (and P2) component has been shown across different sensory modalities (audition, vision, touch), emphasizing the modality independence of the u…
 
 </details>
 
 ---
 
-## [Cognitive Load modulates the exploration-exploitation trade-off Through Reconfiguration of an IPS-Centered Decision Network](https://www.biorxiv.org/content/10.64898/2026.11.21.768355v1?rss=1)
-*bioRxiv neuroscience*  
-Score: **0.50**  
-Published: 2026-11-23T00:00:00+00:00
-Tags: cognitive load, decision making, neuroscience
+## [Sequential digital cognitive screening and plasma biomarkers for detection of Alzheimer’s disease](https://www.nature.com/articles/s43587-026-01290-0)
+*Nature Aging*  
+Score: **0.65**  
+Published: 2026-11-27T00:00:00+00:00
+Tags: Alzheimer’s, cognitive screening, neuroimaging
 
-Investigates how cognitive load affects decision-making networks, linking individual cognitive processes and brain organization.
+While this paper leans towards clinical applications, its focus on cognitive assessment relates to individual cognitive profiles in neuroimaging.
 
 <details>
 <summary>RSS summary</summary>
 
-In dynamic environments where rewards continuously change, adaptive decision-making requires ongoing updates of option-value and uncertainty estimates to balance exploration and exploitation. This process depends on cognitive resources and involves coordinated interactions among multiple brain regions; however, how cognitive load affects directed exploration in such dynamic environments, and whether these effects are accompanied by changes in interactions among exploration-related brain regions,…
+<p>Nature Aging, Published online: 27 November 2026; <a href="https://www.nature.com/articles/s43587-026-01290-0">doi:10.1038/s43587-026-01290-0</a></p>Researchers tested a sequential triaging approach that combined digital cognitive assessments and blood tests for the detection of Alzheimer’s disease. They found these two tools could save more than 60% of individuals from detailed cognitive evaluations and up to 85% from needing amyloid brain scans.
 
 </details>
 
 ---
 
-## [A shared meaning component across languages in the human brain](https://www.nature.com/articles/s41593-026-02523-6)
+## [Working Memory in Duration Perception: Toward a Unified Representational Framework](https://onlinelibrary.wiley.com/doi/10.1111/cogs.70285?af=R)
+*Cognitive Science*  
+Score: **0.60**  
+Published: 2026-11-29T08:00:00+00:00
+Tags: memory, cognitive neuroscience, working memory
+
+This paper discusses cognitive mechanisms related to working memory and perception, which may involve neural representation and individual differences.
+
+<details>
+<summary>RSS summary</summary>
+
+Cognitive Science, Volume 50, Issue 11, November 2026.
+
+</details>
+
+---
+
+## [Mechanism-grounded RNA velocity: from kinetic models to deep learning and foundation models](https://www.nature.com/articles/s41592-026-03387-1)
+*Nature Methods*  
+Score: **0.55**  
+Published: 2026-11-27T00:00:00+00:00
+Tags: methods, connectivity, network, neuroscience
+
+This perspective on RNA velocity has implications for understanding neural connectivity and network modeling, linking back to cognitive functions.
+
+<details>
+<summary>RSS summary</summary>
+
+<p>Nature Methods, Published online: 27 November 2026; <a href="https://www.nature.com/articles/s41592-026-03387-1">doi:10.1038/s41592-026-03387-1</a></p>This Perspective reviews recent developments in RNA velocity methods and models and proposes four complementary strategies for mechanism-grounded RNA velocity inference.
+
+</details>
+
+---
+
+## [Chronically activated microglia restrict the reactivation of latent viral infection at the expense of neuronal synaptic connectivity](https://www.nature.com/articles/s41593-026-02508-5)
 *Nature Neuroscience*  
 Score: **0.50**  
-Published: 2026-11-23T00:00:00+00:00
-Tags: language, fMRI, cognition
+Published: 2026-11-30T00:00:00+00:00
+Tags: connectivity, microglia
 
-Utilizes fMRI to explore shared brain functions in language, connecting to cognitive representations and processing.
-
----
-
-## [Aligning episodic memory scores from different time points](https://link.springer.com/article/10.3758/s13423-026-03046-8)
-*Psychonomic Bulletin & Review*  
-Score: **0.50**  
-Published: 2026-11-23T00:00:00+00:00
-Tags: episodic memory, cognition, assessment
-
-Discusses methods to align episodic memory assessments, relevant for understanding memory processes over time.
+The research explores how microglial behavior affects synaptic connectivity, relevant to neuronal organization but primarily focuses on a pathological context, which may be of lesser interest.
 
 <details>
 <summary>RSS summary</summary>
 
-<p>To measure episodic memory, recall of sentences or words with or without cues or enactment is commonly used. In longitudinal studies, participants may join at different points or drop out, yet comparison of episodic memory is still desired. The aim of this study is to explore different methods of linking scores obtained at different time points, to allow for comparability between scores from various test administrations. When the same instrument is used across timepoints, a possibility is to …
+<p>Nature Neuroscience, Published online: 30 November 2026; <a href="https://www.nature.com/articles/s41593-026-02508-5">doi:10.1038/s41593-026-02508-5</a></p>Keeping a dormant brain virus in check may come at a cost. In mice, the brain’s immune cells stay on alert to control the infection, but the ongoing defense also damages connections between brain cells, making learning and remembering more difficult.
 
 </details>
 
 ---
 
-## [Attention and Explicit Knowledge Drive Predictive Sharpening in Early Visual Cortex](https://direct.mit.edu/jocn/article/38/12/2223/138353/Attention-and-Explicit-Knowledge-Drive-Predictive)
-*Journal of Cognitive Neuroscience*  
-Score: **0.45**  
-Published: 2026-12-01T00:00:00+00:00
-Tags: attention, cognitive neuroscience
-
-This paper explores the interaction of attention with sensory perception, relevant but indirectly related to the user's main interests.
-
-<details>
-<summary>RSS summary</summary>
-
-<span class="paragraphSection"><div class="boxTitle">Abstract</div>Perception is increasingly understood as an inferential process in which sensory input is interpreted in light of prior knowledge. Although predictive effects are widely documented in sensory cortices and interact with higher cognitive functions such as attention, predictive processes are generally assumed to unfold implicitly. Consequently, research often overlooks the possibility that participants may possess explicit knowledge…
-
-</details>
-
----
-
-## [Multimodal digital biomarker for asthma: complementary roles of vocal, clinical and demographic factors](https://www.nature.com/articles/s41746-026-03465-w)
-*npj Digital Medicine*  
-Score: **0.45**  
-Published: 2026-11-22T00:00:00+00:00
-Tags: methods, biomarkers, health
-
-While focusing on asthma, it employs multimodal analysis, a methodology highly relevant for neuroimaging and cognitive research.
-
-<details>
-<summary>RSS summary</summary>
-
-<p>npj Digital Medicine, Published online: 22 November 2026; <a href="https://www.nature.com/articles/s41746-026-03465-w">doi:10.1038/s41746-026-03465-w</a></p>Multimodal digital biomarker for asthma: complementary roles of vocal, clinical and demographic factors
-
-</details>
-
----
-
-## [Abstract Property-selective Clusters Link Continuous Property Representations to Discrete Category-selective Regions in Human Higher Visual Cortex](https://direct.mit.edu/jocn/article/38/12/2252/139022/Abstract-Property-selective-Clusters-Link)
-*Journal of Cognitive Neuroscience*  
+## [Event-based machine-learned reduction of biophysically detailed neuron models](https://www.biorxiv.org/content/10.64898/2026.11.28.769855v1?rss=1)
+*bioRxiv neuroscience*  
 Score: **0.40**  
-Published: 2026-12-01T00:00:00+00:00
-Tags: visual perception, cognition
+Published: 2026-11-30T00:00:00+00:00
+Tags: methods, modeling
 
-While addressing visual perception, it lacks a direct tie to mental imagery, memory, or connectivity themes.
+Although it discusses computational modeling relevant to neuroscience, it lacks direct connection to cognitive topics such as memory or mental imagery, which are core to the user’s focus.
 
 <details>
 <summary>RSS summary</summary>
 
-<span class="paragraphSection"><div class="boxTitle">Abstract</div>Object representations in the human higher visual cortex (HVC) support complex recognition behaviors early in development, yet the principles linking continuous dimensional representations and discrete category-selective areas in the HVC remain incompletely understood. Here, we propose a “property–cluster–category” organization that bridges object conceptual dimensions and discrete category areas in the HVC. Using a large-scale n…
+Biophysically detailed neuron models preserve details that enable insights into neural mechanisms and possible interventions, but this introduces computational costs that make scaling them to large networks where functional outcomes arise impractical. Instead of traditional differential equation-based simulation, we propose a new strategy to help bridge these two competing goals. In our strategy, a bidirectional LSTM (or bidirectional GRU) is trained on biophysical simulation experiments to prod…
 
 </details>
 
 ---
 
-## [Mindfulness-Oriented Recovery Enhancement and ED Visits in Opioid Use](https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2856965)
+## [[Comment] Deep brain stimulation for Tourette's syndrome](https://www.thelancet.com/journals/laneur/article/PIIS1474-4422(26)00431-X/fulltext?rss=yes)
+*Lancet Neurology*  
+Score: **0.40**  
+Published: 2026-11-27T23:30:01+00:00
+Tags: neurostimulation, neuroscience, TI, disorders
+
+This commentary touches upon neurological interventions, possibly related to brain functions and disorders, relevant to understanding neural connectivity and organization.
+
+<details>
+<summary>RSS summary</summary>
+
+Tourette's syndrome is a neurodevelopmental disorder characterised by motor and vocal tics that, in severe cases, can substantially impair everyday functioning and cause pain or self-injury. Although behavioural and pharmacological treatments benefit many patients, some continue to have severely disabling tics despite adequate treatment. Deep brain stimulation (DBS) has been investigated for severe Tourette's syndrome for more than 25 years. Given the small number of patients potentially eligibl…
+
+</details>
+
+---
+
+## [Measuring What Matters Most in Alzheimer Disease Treatment](https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2857157)
 *JAMA Network Open*  
-Score: **0.40**  
-Published: 2026-11-23T00:00:00+00:00
-Tags: mindfulness, cognitive interventions, health
+Score: **0.35**  
+Published: 2026-11-30T00:00:00+00:00
+Tags: Alzheimer's, memory
 
-Examines psychological interventions and their impact on health, connecting to cognitive-behavioral aspects and recovery processes.
-
-<details>
-<summary>RSS summary</summary>
-
-Emergency Medicine
-
-</details>
-
----
-
-## [Transcriptome changes of disinhibited somatostatin neurons in the medial prefrontal cortex mediating male-specific stress resilience](https://www.nature.com/articles/s41398-026-04576-4)
-*Translational Psychiatry*  
-Score: **0.40**  
-Published: 2026-11-22T00:00:00+00:00
-Tags: gene expression, neurology, stress resilience
-
-Although focused on genetics, this paper informs on neural mechanisms that influence individual variability in behaviour and stress response.
+While related to Alzheimer’s disease, the paper does not engage with cognitive neuroscience methods or mental imagery, making it less relevant to the user's core interests.
 
 <details>
 <summary>RSS summary</summary>
 
-<p>Translational Psychiatry, Published online: 22 November 2026; <a href="https://www.nature.com/articles/s41398-026-04576-4">doi:10.1038/s41398-026-04576-4</a></p>Transcriptome changes of disinhibited somatostatin neurons in the medial prefrontal cortex mediating male-specific stress resilience
+Geriatrics
 
 </details>
 
